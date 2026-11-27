@@ -71,7 +71,7 @@ for (let i = 1; i <= 999; i++) {
   const emoDesc = (item.emoDesc || '').trim();
   const interior = (item.interior || '').trim() || 'Qonaq otağı, yataq otağı, ofis və iş otaqları üçün uyğundur.';
   const gift = (item.gift || '').trim() || 'Doğum günü, ev açımı və özəl günlər üçün uyğundur.';
-  const metaDesc = `${title} (${code}) – Kanvas 15–100 AZN, Məxmər 40–200 AZN. Şəkidən bütün Azərbaycana Azərpoçt, avtobus və karqo ilə çatdırılma.`;
+  const metaDesc = [`${title} (${code}) – Kanvas 15–100 AZN, Məxmər 40–200 AZN. Şəkidən bütün Azərbaycana Azərpoçt, avtobus və karqo ilə çatdırılma.`, `${title} (${code}) – Kanvas 15–100 AZN, Məxmər 40–200 AZN. Bakı və bölgələrə Azərpoçt, avtobus və karqo ilə çatdırılma.`, `${title} (${code}) – Kanvas 15–100 AZN, Məxmər 40–200 AZN. Bütün Azərbaycana sürətli çatdırılma.`].find(x => x.length <= 158) || `${title} – Kanvas 15–100 AZN, Məxmər 40–200 AZN. Bütün Azərbaycana sürətli çatdırılma.`;
   products.push({ num, jpg, webp: fs.existsSync(webpFull) ? webpRel : jpg, code, slug, title, cat, seoDesc, emoDesc, interior, gift, metaDesc });
 }
 console.log(`Mövcud tablo: ${products.length}, Yeni yaradılan WebP: ${webpConverted}`);
@@ -354,7 +354,7 @@ for (const [cat, items] of [...categoriesMap.entries()].sort((a, b) => b[1].leng
 
   writeOut(`kateqoriya/${cat}/index.html`, layout({
     title: `${cname} – 15–200 AZN | TabloStyle`,
-    desc: `${cname} kolleksiyası (${items.length} dizayn). Standart ölçülərdə kanvas (15–100 AZN) və məxmər (40–200 AZN) divar tabloları.`,
+    desc: `${cname} kolleksiyası (${items.length} dizayn). Standart ölçülərdə kanvas (15–100 AZN) və məxmər (40–200 AZN) divar tabloları. Azərbaycan üzrə çatdırılma.`,
     canonical: cUrl,
     schema: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: cname, url: cUrl, numberOfItems: items.length },
     body: `<div class="crumb"><a href="/">Ana Səhifə</a> › <a href="/kateqoriya">Kateqoriyalar</a> › ${esc(cname)}</div><h1>${esc(cname)}</h1><p>${esc(CAT_TIPS[cat] || '')} Bu bölmədə ${items.length} ədəd divar tablosu mövcuddur.</p><div class="cards">${gridHtml}</div>`
