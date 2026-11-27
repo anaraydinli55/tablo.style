@@ -335,7 +335,7 @@ for (const p of products) {
 ${relatedHtml}`;
 
   writeOut(`tablo/${p.slug}/index.html`, layout({
-    title: `${p.title} (${p.code}) – 15–200 AZN | TabloStyle`,
+    title: ((t, c) => `${t} (${c}) | TabloStyle`.length <= 65 ? `${t} (${c}) | TabloStyle` : (`${t} | TabloStyle`.length <= 65 ? `${t} | TabloStyle` : `${t.slice(0, 50).replace(/\s+\S*$/, '').replace(/[ –,-]+$/, '')} | TabloStyle`))(p.title, p.code),
     desc: p.metaDesc,
     canonical: prodUrl,
     schema,

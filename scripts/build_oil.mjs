@@ -227,7 +227,7 @@ const listCards = PAINTINGS.map(p => `
   </a>`).join('');
 
 writeOut('el-isi-yagli-boya/index.html', pageHtml({
-  title: 'Azərbaycanlı Rəssamların Əl İşi Yağlı Boya Tabloları | Tablo Style Gallery',
+  title: 'Azərbaycanlı Rəssamların Yağlı Boya Tabloları | TabloStyle',
   desc: 'Azərbaycanlı rəssamların kətan üzərində əl işi yağlı boya ilə çəkdiyi 7 orijinal divar tablosu. Bütün Azərbaycana çatdırılma.',
   canonical: `${BASE}/el-isi-yagli-boya`,
   schema: {
@@ -262,7 +262,7 @@ for (const p of PAINTINGS) {
     </a>`).join('');
 
   writeOut(`${p.slug}/index.html`, pageHtml({
-    title: `${p.title} – Əl İşi Yağlı Boya | Tablo Style Gallery`,
+    title: `${p.title} – Yağlı Boya | TabloStyle`,
     desc: p.desc,
     canonical: pUrl,
     schema: {

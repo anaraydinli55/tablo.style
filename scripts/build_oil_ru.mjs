@@ -142,7 +142,7 @@ const cardsHtml = PAINTINGS_RU.map(p => `
   </a>`).join('');
 
 writeOut('ru/el-isi-yagli-boya/index.html', pageHtml({
-  title: 'Картины маслом ручной работы азербайджанских художников | Tablo Style Gallery',
+  title: 'Картины маслом азербайджанских художников | TabloStyle',
   desc: '7 оригинальных картин маслом на холсте ручной работы от азербайджанских художников. Доставка по всему Азербайджану.',
   azPath: '/el-isi-yagli-boya',
   ruPath: '/ru/el-isi-yagli-boya',
@@ -169,7 +169,7 @@ for (const p of PAINTINGS_RU) {
     </a>`).join('');
 
   writeOut(`ru/${p.slug}/index.html`, pageHtml({
-    title: `${p.title} – Картина маслом ручной работы | Tablo Style Gallery`,
+    title: `${p.title} – Картина маслом | TabloStyle`.length <= 65 ? `${p.title} – Картина маслом | TabloStyle` : `${p.title} | TabloStyle`,
     desc: p.desc,
     azPath,
     ruPath,
