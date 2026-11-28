@@ -2234,7 +2234,7 @@ function buildCard(art, idx) {
   card.innerHTML = `
     <div class="art-img-wrap" role="button" tabindex="0" aria-label="Böyüt: ${art.code}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.closest('article').click();}">
       <img src="/webp/${art.num}.webp" onerror="this.onerror=null;this.src='${CONFIG.imageFolder}${art.num}${CONFIG.imageExt}'"
-           alt="${displayTitle} – divar tablosu ${art.code}" loading="lazy" decoding="async" width="450" height="480">
+           alt="${displayTitle} – divar tablosu ${art.code}" loading="lazy" decoding="async" width="360" height="384">
       <div class="art-overlay" aria-hidden="true"><span class="art-overlay-icon">🔍</span></div>
     </div>
     <div class="art-info">
