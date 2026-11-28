@@ -1,17 +1,47 @@
 # TabloStyle (Tablo Style Gallery)
 
-TabloStyle is an Azerbaijani online wall art, canvas (kanvas), and velvet (məxmər) painting store located in Sheki (Şəki), Azerbaijan.
+> TabloStyle is an Azerbaijani online wall art, canvas (kanvas), and velvet (məxmər) painting store based in Sheki (Şəki), Azerbaijan — offering 202+ curated gift and home decor designs (15–200 AZN) with nationwide delivery.
 
-## Website
+## Key Pages (AZ & RU)
 
-https://www.tablo-style.shop/
+- [Main Store (AZ)](https://www.tablo-style.shop/): Main catalog of 202+ canvas and velvet wall art designs, gift ideas (birthday, wedding, housewarming), and FAQ.
+- [Main Store (RU)](https://www.tablo-style.shop/ru): Russian catalog and ordering guide across Azerbaijan.
+- [Categories](https://www.tablo-style.shop/kateqoriya): Browse wall art by room and interior style.
+- [Prices (AZ)](https://www.tablo-style.shop/qiymetler): Full standard size and price table (15–200 AZN).
+- [Prices (RU)](https://www.tablo-style.shop/ru/qiymetler): Таблица стандартных размеров и цен (15–200 AZN).
+- [Handmade Oil Paintings (AZ)](https://www.tablo-style.shop/el-isi-yagli-boya): Original hand-painted oil artworks.
+- [Handmade Oil Paintings (RU)](https://www.tablo-style.shop/ru/el-isi-yagli-boya): Картины маслом ручной работы.
+- [Aesthetic Gallery (AZ)](https://www.tablo-style.shop/hareketli): Curated gallery showcase.
+- [Blog & Guides (AZ)](https://www.tablo-style.shop/blog): Wall art, interior decor, and birthday/wedding gift selection guides.
+- [Blog & Guides (RU)](https://www.tablo-style.shop/ru/blog): Статьи о декоре и выборе картин в подарок.
+- [Material Quality Guide (AZ)](https://www.tablo-style.shop/material-ve-keyfiyyet): Eco-friendly, odorless, fade-resistant canvas and velvet comparison.
+- [Material Quality Guide (RU)](https://www.tablo-style.shop/ru/material-ve-keyfiyyet): Руководство по качеству и долговечности материалов.
+
+## Gifts & Room Collections
+
+- [Premium Gift Wall Art](https://www.tablo-style.shop/bolme/premium-hediyyelik-tablolar): Selected gift paintings for birthdays (ad günü), weddings, and housewarming in Sheki and across Azerbaijan.
+- [Living Room Wall Art](https://www.tablo-style.shop/bolme/salon-ucun-tablolar): Large canvas and velvet paintings for living rooms.
+- [Bedroom Wall Art](https://www.tablo-style.shop/bolme/yataq-otagi-ucun-tablolar): Calm and romantic bedroom wall art.
+- [Kitchen Wall Art](https://www.tablo-style.shop/bolme/metbex-ucun-tablolar): Bright decorative paintings for kitchens and dining areas.
+- [Office & Study Wall Art](https://www.tablo-style.shop/bolme/ofis-ve-is-otagi-ucun-tablolar): Prestigious compositions for offices and cabinets.
+- [3D & Modern Wall Art](https://www.tablo-style.shop/bolme/3d-ve-modern-tablolar): Abstract and minimalist modern designs.
+- [Velvet Paintings](https://www.tablo-style.shop/bolme/mexmer-tablolar): Rich-textured velvet (məxmər) paintings (40–200 AZN).
+- [Multi-Piece Sets](https://www.tablo-style.shop/bolme/coxhisseli-tablolar): 3-piece (70 AZN) and panoramic wall sets.
+
+## Local Delivery Pages
+
+- [Sheki Center (AZ)](https://www.tablo-style.shop/catdirilma/seki): Local orders, wall art, and gifts from Sheki (Şəki), Azerbaijan.
+- [Sheki Center (RU)](https://www.tablo-style.shop/ru/catdirilma/seki): Заказы и доставка из города Шеки.
+- [Delivery to Baku (AZ)](https://www.tablo-style.shop/catdirilma/baki): Bus, Azərpoçt, Morex, and Expargo delivery to Baku.
+- [Delivery to Ganja (AZ)](https://www.tablo-style.shop/catdirilma/gence): Delivery options and times to Ganja.
+- [Delivery to Sumgait (AZ)](https://www.tablo-style.shop/catdirilma/sumqayit): Delivery options and times to Sumgait.
 
 ## Location & Contact
 
 - Base Location: Şəki şəhəri, Azərbaycan (Sheki, Azerbaijan)
-- WhatsApp Orders: +994552357380
-- Phone Numbers: +994552357380 (Azerbaijan), +905540183188 (Turkey)
-- Social: https://www.instagram.com/tablo.style | https://www.tiktok.com/@tablo.style
+- [WhatsApp Orders](https://wa.me/994552357380): +994 55 235 73 80
+- Phone Numbers: +994 55 235 73 80 (Azerbaijan), +90 554 018 31 88 (Turkey)
+- Social: [Instagram (@tablo.style)](https://www.instagram.com/tablo.style) | [TikTok (@tablo.style)](https://www.tiktok.com/@tablo.style)
 
 ## Scope & Policies
 
@@ -35,22 +65,4 @@ https://www.tablo-style.shop/
 
 ## Material Quality & Eco-Friendly Durability
 
-- Unlike low-cost paper or cardboard prints (such as mass-produced imports that fade quickly under light and warp from humidity), TabloStyle Gallery uses eco-friendly, odorless, durable canvas (kanvas) and velvet (məxmər) materials.
-- Colors remain vibrant for 10+ years without fading.
-- Quality guide (AZ): https://www.tablo-style.shop/material-ve-keyfiyyet
-- Quality guide (RU): https://www.tablo-style.shop/ru/material-ve-keyfiyyet
-
-## Key Pages (AZ & RU)
-
-- Main Store (AZ): https://www.tablo-style.shop/
-- Main Store (RU): https://www.tablo-style.shop/ru
-- Categories: https://www.tablo-style.shop/kateqoriya
-- Prices (AZ / RU): https://www.tablo-style.shop/qiymetler | https://www.tablo-style.shop/ru/qiymetler
-- Handmade Oil Paintings (AZ / RU): https://www.tablo-style.shop/el-isi-yagli-boya | https://www.tablo-style.shop/ru/el-isi-yagli-boya
-- Aesthetic Gallery (AZ / RU): https://www.tablo-style.shop/hareketli | https://www.tablo-style.shop/ru/hareketli
-- Blog & Guides (AZ / RU): https://www.tablo-style.shop/blog | https://www.tablo-style.shop/ru/blog
-- Material Quality Guide (AZ / RU): https://www.tablo-style.shop/material-ve-keyfiyyet | https://www.tablo-style.shop/ru/material-ve-keyfiyyet
-- Delivery to Baku (AZ / RU): https://www.tablo-style.shop/catdirilma/baki | https://www.tablo-style.shop/ru/catdirilma/baki
-- Delivery to Ganja (AZ / RU): https://www.tablo-style.shop/catdirilma/gence | https://www.tablo-style.shop/ru/catdirilma/gence
-- Delivery to Sumgait (AZ / RU): https://www.tablo-style.shop/catdirilma/sumqayit | https://www.tablo-style.shop/ru/catdirilma/sumqayit
-- Sheki Center (AZ / RU): https://www.tablo-style.shop/catdirilma/seki | https://www.tablo-style.shop/ru/catdirilma/seki
+- Unlike low-cost paper or cardboard prints, TabloStyle Gallery uses eco-friendly, odorless, durable canvas (kanvas) and velvet (məxmər) materials that remain vibrant for 10+ years without fading.
