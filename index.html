@@ -285,7 +285,8 @@
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"></noscript>
 
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="/images/logo.png">
@@ -335,6 +336,7 @@
   </div>
 </header>
 
+<main>
 <!-- ═══════════════════════════════════ HERO ══════════ -->
 <section class="hero" aria-label="Qalereya girişi">
   <div class="hero-bg"></div>
@@ -565,6 +567,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- ═══════════════════════════════════ FOOTER ════════ -->
 <footer class="site-footer">
   <div class="container">
@@ -583,7 +587,7 @@
         </div>
       </div>
       <div class="footer-links">
-        <h4>Keçidlər</h4>
+        <h3>Keçidlər</h3>
         <a href="#katalog">Kataloq</a>
         <a href="/kateqoriya">Kateqoriyalar</a>
         <a href="/qiymetler">Qiymətlər</a>
@@ -598,7 +602,7 @@
               <a href="/material-ve-keyfiyyet">Material və Keyfiyyət</a>
       </div>
       <div class="footer-cities">
-        <h4>Avtobusla Çatdırılma Bölgələri (5 AZN)</h4>
+        <h3>Avtobusla Çatdırılma Bölgələri (5 AZN)</h4>
         <p>Şəki (Mərkəz) · Balakən · Zaqatala · Qax · Mingəçevir · Bərdə · Gəncə · Yevlax · Oğuz · Qəbələ · İsmayıllı · Şamaxı · Bakı · Sumqayıt · Ucar · Kürdəmir · Qobustan · Göyçay</p>
         <p style="margin-top:8px;"><strong>Bütün şəhər və bölgələrə:</strong> Azərpoçt (3–10 AZN), Morex və ya Expargo karqo ilə çatdırılma.</p>
       </div>
@@ -632,6 +636,6 @@
   <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#fff" d="M16 2C8.27 2 2 8.27 2 16c0 2.44.65 4.72 1.77 6.7L2 30l7.52-1.73A13.94 13.94 0 0 0 16 30c7.73 0 14-6.27 14-14S23.73 2 16 2Zm7.6 19.4c-.32.9-1.87 1.73-2.56 1.84-.66.1-1.5.14-2.42-.15a22.2 22.2 0 0 1-2.19-.81C13.1 21.1 10.9 18.5 10.7 18.24c-.2-.26-1.62-2.15-1.62-4.1 0-1.94 1.02-2.9 1.38-3.3.36-.4.79-.5 1.05-.5l.75.01c.24.01.57-.09.89.68l1.14 2.78c.1.23.05.5-.06.7l-.44.57-.43.44c-.14.14-.29.3-.12.59.17.28.76 1.25 1.63 2.02 1.12.99 2.07 1.3 2.36 1.44.29.14.46.12.63-.07l1.02-1.16c.19-.22.38-.15.63-.06l2.91 1.37c.27.13.45.2.52.3.07.1.07.6-.25 1.5Z"/></svg>
 </a>
 
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>

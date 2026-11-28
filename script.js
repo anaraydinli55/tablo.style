@@ -2226,25 +2226,21 @@ function renderGallery() {
 function buildCard(art, idx) {
   const card = document.createElement('article');
   card.className = 'art-card fade-up';
-  card.setAttribute('role', 'button');
-  card.setAttribute('tabindex', '0');
-  card.setAttribute('aria-label', `Tablo ${art.code}`);
   card.onclick   = () => openModal(idx);
-  card.onkeydown = (e) => { if (e.key === 'Enter') openModal(idx); };
   const waMsg        = encodeURIComponent(CONFIG.waText(art.code));
   const ruArt = getRuArt(art.num);
   const displayTitle = (ruArt && ruArt.t) || art.title  || `${IS_RU ? 'Картина' : 'Tablo'} #${art.num}`;
   const displayArt   = art.artist || (IS_RU ? 'Неизвестный художник' : 'Naməlum rəssam');
   card.innerHTML = `
-    <div class="art-img-wrap">
+    <div class="art-img-wrap" role="button" tabindex="0" aria-label="Böyüt: ${art.code}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.closest('article').click();}">
       <img src="/webp/${art.num}.webp" onerror="this.onerror=null;this.src='${CONFIG.imageFolder}${art.num}${CONFIG.imageExt}'"
-           alt="${displayTitle} – divar tablosu ${art.code}" loading="lazy" decoding="async" width="400" height="400">
+           alt="${displayTitle} – divar tablosu ${art.code}" loading="lazy" decoding="async" width="450" height="480">
       <div class="art-overlay" aria-hidden="true"><span class="art-overlay-icon">🔍</span></div>
     </div>
     <div class="art-info">
-      <div class="art-code">${art.code} · <span style="color:#d4af37">${IS_RU ? 'от 15 AZN' : '15 AZN-dən'}</span></div>
+      <div class="art-code">${art.code} · <span style="color:#855e00">${IS_RU ? 'от 15 AZN' : '15 AZN-dən'}</span></div>
       <h3 class="art-title"><a href="/tablo/${art.code.toLowerCase()}" onclick="event.stopPropagation()" style="color:inherit;text-decoration:none;">${displayTitle}</a><br>
-        <small style="font-size:.8rem;font-style:normal;color:#888"><a href="/tablo/${art.code.toLowerCase()}" onclick="event.stopPropagation()" style="color:#d4af37;text-decoration:underline;">${IS_RU ? 'Размеры и цены →' : 'Ölçü və qiymətlərə bax →'}</a></small></h3>
+        <small style="font-size:.8rem;font-style:normal;color:#888"><a href="/tablo/${art.code.toLowerCase()}" onclick="event.stopPropagation()" aria-label="${IS_RU ? 'Размеры и цены' : 'Ölçü və qiymətlərə bax'} — ${art.code}" style="color:#855e00;text-decoration:underline;">${IS_RU ? 'Размеры и цены →' : 'Ölçü və qiymətlərə bax →'}</a></small></h3>
       <a class="art-wa" href="https://wa.me/${CONFIG.waNumber}?text=${waMsg}"
          target="_blank" rel="noopener" onclick="event.stopPropagation()" aria-label="WhatsApp sifariş">
         <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
