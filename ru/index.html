@@ -312,16 +312,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </footer>
 
-<div class="modal-backdrop" id="imgModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="if(event.target===this)closeModal()">
-  <div class="modal-box">
-    <button class="modal-close" id="modalCloseBtn" aria-label="Закрыть" onclick="closeModal()">✕</button>
-    <button class="modal-nav modal-prev" aria-label="Предыдущая" onclick="modalNav(-1)">‹</button>
-    <button class="modal-nav modal-next" aria-label="Следующая" onclick="modalNav(1)">›</button>
-    <div class="modal-img-wrap"><img id="modalImg" src="" alt=""></div>
-    <div class="modal-body">
+<div id="imgModal" class="modal" role="dialog" aria-modal="true" aria-label="Просмотр изображения" onclick="closeModalOnBg(event)">
+  <div class="modal-inner">
+    <button class="modal-close" onclick="closeModal()" aria-label="Закрыть" id="modalCloseBtn">✕</button>
+    <button class="modal-nav modal-prev" onclick="modalNav(-1)" aria-label="Предыдущая">‹</button>
+    <div class="modal-img-wrap">
+      <img id="modalImg" src="" alt="" loading="lazy">
+    </div>
+    <button class="modal-nav modal-next" onclick="modalNav(1)" aria-label="Следующая">›</button>
+    <div class="modal-info">
       <div class="modal-code" id="modalCode"></div>
-      <h3 class="modal-title" id="modalTitle"></h3>
-      <p class="modal-desc" id="modalDesc"></p>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
       <a id="modalWA" href="#" target="_blank" rel="noopener" class="btn-primary">Заказать в WhatsApp</a>
     </div>
   </div>
