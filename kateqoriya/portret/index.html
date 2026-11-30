@@ -77,6 +77,13 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1
 .wa-float svg{width:28px;height:28px}
 @keyframes waPulse{0%,100%{box-shadow:0 6px 24px rgba(37,211,102,.45)}50%{box-shadow:0 6px 36px rgba(37,211,102,.7)}}
 </style>
+<style id="lang-switch-css">
+.navlinks,.top-links{align-items:center}
+.lang-switch{display:inline-flex;align-items:center;background:#2a2520;border:1px solid rgba(212,160,23,.4);border-radius:999px;padding:3px 6px;gap:6px}
+.lang-switch .lang-btn{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;color:#f5f0e8;line-height:1.2;text-decoration:none;opacity:1}
+.lang-switch .lang-btn.active{background:linear-gradient(135deg,#b8860b,#d4a017);color:#1a1612}
+.lang-sep{color:rgba(212,160,23,.7);font-size:13px;font-weight:400;line-height:1;user-select:none}
+</style>
 </head>
 <body>
 <header class="top">
@@ -87,6 +94,7 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1
     <a href="/qiymetler">Qiymətlər</a>
     <a href="/blog">Bloq</a>
     <a href="/catdirilma/baki">Çatdırılma</a>
+      <div class="lang-switch"><a href="/kateqoriya/portret" class="lang-btn active">AZ</a><span class="lang-sep" aria-hidden="true">|</span><a href="/ru#katalog" class="lang-btn">RU</a></div>
   </nav>
 </header>
 <main class="wrap">
